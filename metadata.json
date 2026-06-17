@@ -1,0 +1,6 @@
+{
+  "name": "Chantlet",
+  "description": "The Sacred Minimalist spiritual practice tracker companion for your smart chanting bracelet.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
